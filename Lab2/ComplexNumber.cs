@@ -53,8 +53,8 @@ namespace Lab2
         public ComplexNumber Multiply(ComplexNumber other)
         {
             return new ComplexNumber(
-                Real * other.Real - Imaginary * other.Imaginary,
-                Real * other.Imaginary + Imaginary * other.Real
+                Real * other.Real,
+                Imaginary * other.Imaginary
             );
         }
 

@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\\u041E\u041E\u041F\\Lab2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{99626098-BD81-4769-A2F6-1881D7FBBF26}|Lab2\\Lab2.csproj|c:\\users\\admin\\desktop\\\u043E\u043E\u043F\\lab2\\lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{99626098-BD81-4769-A2F6-1881D7FBBF26}|Lab2\\Lab2.csproj|solutionrelative:lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{F319D487-73D8-7112-8F5F-41EC036A539B}|Lab2\\Lab2.csproj|c:\\users\\admin\\desktop\\\u043E\u043E\u043F\\lab2\\lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F319D487-73D8-7112-8F5F-41EC036A539B}|Lab2\\Lab2.csproj|solutionrelative:lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99626098-BD81-4769-A2F6-1881D7FBBF26}|Lab2\\Lab2.csproj|c:\\users\\admin\\desktop\\\u043E\u043E\u043F\\lab2\\lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99626098-BD81-4769-A2F6-1881D7FBBF26}|Lab2\\Lab2.csproj|solutionrelative:lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F319D487-73D8-7112-8F5F-41EC036A539B}|Lab2\\Lab2.csproj|c:\\users\\admin\\desktop\\\u043E\u043E\u043F\\lab2\\lab2\\complexnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F319D487-73D8-7112-8F5F-41EC036A539B}|Lab2\\Lab2.csproj|solutionrelative:lab2\\complexnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99626098-BD81-4769-A2F6-1881D7FBBF26}|Lab2\\Lab2.csproj|c:\\users\\admin\\desktop\\\u043E\u043E\u043F\\lab2\\lab2\\complexnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99626098-BD81-4769-A2F6-1881D7FBBF26}|Lab2\\Lab2.csproj|solutionrelative:lab2\\complexnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F319D487-73D8-7112-8F5F-41EC036A539B}|Lab2\\Lab2.csproj|c:\\users\\admin\\desktop\\\u043E\u043E\u043F\\lab2\\lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F319D487-73D8-7112-8F5F-41EC036A539B}|Lab2\\Lab2.csproj|solutionrelative:lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,26 +26,26 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u041E\u041E\u041F\\Lab2\\Lab2\\Form1.cs",
               "RelativeDocumentMoniker": "Lab2\\Form1.cs",
               "ToolTip": "C:\\Users\\Admin\\Desktop\\\u041E\u041E\u041F\\Lab2\\Lab2\\Form1.cs",
               "RelativeToolTip": "Lab2\\Form1.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAowDIAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-22T08:02:55.319Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "ComplexNumber.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u041E\u041E\u041F\\Lab2\\Lab2\\ComplexNumber.cs",
               "RelativeDocumentMoniker": "Lab2\\ComplexNumber.cs",
               "ToolTip": "C:\\Users\\Admin\\Desktop\\\u041E\u041E\u041F\\Lab2\\Lab2\\ComplexNumber.cs",
               "RelativeToolTip": "Lab2\\ComplexNumber.cs",
-              "ViewState": "AgIAADcAAAAAAAAAAADwv0AAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAACMAAAAAAAAAAAAswDcAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-22T07:58:39.162Z",
               "EditorCaption": ""

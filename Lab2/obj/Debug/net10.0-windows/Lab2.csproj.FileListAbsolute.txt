@@ -14,3 +14,4 @@ C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\refint\Lab2.dl
 C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\Lab2.pdb
 C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\Lab2.genruntimeconfig.cache
 C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\ref\Lab2.dll
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\Lab2.sourcelink.json
