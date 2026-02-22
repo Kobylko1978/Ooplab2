@@ -1,0 +1,16 @@
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\bin\Debug\net10.0-windows\Lab2.exe
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\bin\Debug\net10.0-windows\Lab2.deps.json
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\bin\Debug\net10.0-windows\Lab2.runtimeconfig.json
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\bin\Debug\net10.0-windows\Lab2.dll
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\bin\Debug\net10.0-windows\Lab2.pdb
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\Lab2.Form1.resources
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\Lab2.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\Lab2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\Lab2.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\Lab2.AssemblyInfo.cs
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\Lab2.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\Lab2.dll
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\refint\Lab2.dll
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\Lab2.pdb
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\Lab2.genruntimeconfig.cache
+C:\Users\Admin\Desktop\ООП\Lab2\Lab2\obj\Debug\net10.0-windows\ref\Lab2.dll
